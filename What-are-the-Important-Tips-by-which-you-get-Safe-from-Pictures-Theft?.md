@@ -4,7 +4,7 @@ So the question is that the pictures of the user are surely secure on the social
 
 Well, the answer is ‘No’ you can’t even imagine that the photos which you are publishing on the social sites are not secure without taking help of the software or technology.
 
-So the excellent way to protect these pictures is to [watermark photos](http://maplelabs.ca) by the software available in the market. This result that no unknown person claim your photos without your permission. 
+So the excellent way to protect these pictures is to [watermark photos](http://maplelabs.ca/watermark-software) by the software available in the market. This result that no unknown person claim your photos without your permission. 
 
 Sometimes when a digital photographer publishes the good pictures on the social site for their business promotion, but they face the failure because somebody in advance already sells the picture which was clicked by the digital photographer to someone.
 
